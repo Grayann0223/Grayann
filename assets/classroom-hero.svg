@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" role="img" aria-labelledby="title desc">
+  <title id="title">溫暖明亮的一年級教室</title>
+  <desc id="desc">有黑板、書架、課桌與學用品的彩色教室插圖。</desc>
+  <rect width="960" height="650" rx="36" fill="#fff7df"/>
+  <path d="M0 458h960v192H0z" fill="#d6eddf"/>
+  <path d="M74 82h812v398H74z" fill="#fffdf8" stroke="#d8e0ea" stroke-width="6"/>
+  <path d="M112 128h506v212H112z" fill="#406f65"/>
+  <path d="M142 164h306" stroke="#d6f0d6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M142 206h390" stroke="#d6f0d6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M142 248h244" stroke="#d6f0d6" stroke-width="12" stroke-linecap="round"/>
+  <rect x="662" y="124" width="158" height="244" rx="14" fill="#f7c75f"/>
+  <path d="M690 160h102M690 212h102M690 264h102M690 316h102" stroke="#a96d2e" stroke-width="8" stroke-linecap="round"/>
+  <rect x="114" y="396" width="190" height="104" rx="12" fill="#64b36f"/>
+  <rect x="356" y="392" width="228" height="110" rx="12" fill="#4aa3df"/>
+  <rect x="638" y="398" width="198" height="100" rx="12" fill="#f47f6b"/>
+  <path d="M155 500v64M264 500v64M396 502v66M544 502v66M680 498v66M800 498v66" stroke="#73584b" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="208" cy="432" r="18" fill="#ffe480"/>
+  <path d="M208 382v34M208 448v34M158 432h34M224 432h34" stroke="#ffe480" stroke-width="10" stroke-linecap="round"/>
+  <rect x="398" y="336" width="40" height="92" rx="8" fill="#ffdf70"/>
+  <path d="M398 336l20-34 20 34z" fill="#3b4557"/>
+  <rect x="454" y="342" width="74" height="74" rx="12" fill="#f7f3ff"/>
+  <path d="M470 366h42M470 388h28" stroke="#8d7de0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M684 390c34-62 100-30 92 26-5 35-43 58-90 48-16-26-16-50-2-74z" fill="#7bc77f"/>
+  <path d="M724 414c-9 34-8 68 6 100" stroke="#3f8052" stroke-width="10" stroke-linecap="round"/>
+  <rect x="700" y="500" width="58" height="54" rx="8" fill="#cf8f4f"/>
+  <circle cx="104" cy="96" r="28" fill="#4aa3df"/>
+  <circle cx="856" cy="94" r="28" fill="#f47f6b"/>
+  <path d="M802 72l20 20 34-42" stroke="#62b46f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

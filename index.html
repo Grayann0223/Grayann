@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一年六班班級網站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="一年六班首頁">
+      <span class="brand-mark">1-6</span>
+      <span>一年六班</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="主要導覽">
+      <a href="#news">最新消息</a>
+      <a href="#rules">班級公約</a>
+      <a href="#homework">功課與學習</a>
+      <a href="#activities">班級活動</a>
+      <a href="#album">班級相簿</a>
+      <a href="#contact">親師聯絡</a>
+      <a href="#resources">學習資源</a>
+      <a href="#honor">榮譽榜</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">快樂學習・健康成長</p>
+        <h1>一年六班班級網站</h1>
+        <p>
+          歡迎來到一年六班！這裡記錄我們的學習生活、班級活動與成長點滴。希望孩子們在快樂、安全、溫暖的班級中，慢慢學會閱讀、表達、合作與負責。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#news">查看通知</a>
+          <a class="button secondary" href="#homework">今日學習</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/classroom-hero.svg" alt="溫暖明亮的一年級教室插圖">
+      </figure>
+    </section>
+
+    <section id="news" class="section section-news">
+      <div class="section-heading">
+        <p class="eyebrow">Announcement</p>
+        <h2>最新消息</h2>
+      </div>
+      <div class="notice-grid">
+        <article class="notice-card">
+          <span class="tag coral">重要</span>
+          <h3>班級重要通知</h3>
+          <p>請家長每日留意聯絡簿與學校公告，掌握最新班級事項。</p>
+        </article>
+        <article class="notice-card">
+          <span class="tag blue">作業</span>
+          <h3>作業提醒</h3>
+          <p>確認孩子完成當日作業，並準備明天需要攜帶的用品。</p>
+        </article>
+        <article class="notice-card">
+          <span class="tag green">活動</span>
+          <h3>活動公告</h3>
+          <p>班級活動與學校活動會在此提醒，方便家長提前安排。</p>
+        </article>
+        <article class="notice-card">
+          <span class="tag yellow">行事</span>
+          <h3>學校行事提醒</h3>
+          <p>留意學校重要日期、放假日、評量與親師活動時間。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="rules" class="section split-section">
+      <div class="section-heading">
+        <p class="eyebrow">Our Promise</p>
+        <h2>班級公約</h2>
+      </div>
+      <ol class="rule-list">
+        <li>上課專心聽講</li>
+        <li>發言先舉手</li>
+        <li>友愛同學，不取笑別人</li>
+        <li>愛惜課本、文具與教室物品</li>
+        <li>排隊守秩序，走廊不奔跑</li>
+        <li>每天保持整潔與好心情</li>
+      </ol>
+    </section>
+
+    <section id="homework" class="section learning-section">
+      <div class="section-heading">
+        <p class="eyebrow">Learning</p>
+        <h2>功課與學習</h2>
+      </div>
+      <div class="learning-board">
+        <div>
+          <h3>每日作業</h3>
+          <p>請依聯絡簿完成作業並養成自己檢查的好習慣。</p>
+        </div>
+        <ul class="pill-list">
+          <li>國語學習重點</li>
+          <li>數學練習提醒</li>
+          <li>閱讀小任務</li>
+          <li>學習單下載區</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="activities" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Class Life</p>
+        <h2>班級活動</h2>
+      </div>
+      <div class="activity-grid">
+        <article>
+          <img src="assets/activity-life.svg" alt="">
+          <h3>生活教育活動</h3>
+        </article>
+        <article>
+          <img src="assets/activity-festival.svg" alt="">
+          <h3>節慶活動</h3>
+        </article>
+        <article>
+          <img src="assets/activity-reading.svg" alt="">
+          <h3>閱讀活動</h3>
+        </article>
+        <article>
+          <img src="assets/activity-art.svg" alt="">
+          <h3>美勞作品分享</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="album" class="section album-section">
+      <div class="section-heading">
+        <p class="eyebrow">Memories</p>
+        <h2>班級相簿</h2>
+      </div>
+      <p class="section-intro">記錄一年六班孩子們的學習與生活點滴。</p>
+      <div class="album-grid">
+        <a class="album-link" href="classroom-learning.html">課堂學習照片</a>
+        <div>作品照片</div>
+        <div>活動花絮</div>
+        <div>班級合照</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <p class="eyebrow">Family</p>
+        <h2>親師聯絡</h2>
+      </div>
+      <div class="contact-box">
+        <p>親師溝通以班級聯絡簿與班級群組為主。</p>
+        <p>重要事項請家長留意每日聯絡簿及學校公告。</p>
+      </div>
+    </section>
+
+    <section id="resources" class="section resources-section">
+      <div class="section-heading">
+        <p class="eyebrow">Resources</p>
+        <h2>學習資源</h2>
+      </div>
+      <div class="resource-list">
+        <a href="#">注音符號練習</a>
+        <a href="#">國語朗讀資源</a>
+        <a href="#">數學小遊戲</a>
+        <a href="#">閱讀推薦書單</a>
+        <a href="#">品格教育小故事</a>
+      </div>
+    </section>
+
+    <section id="honor" class="section honor-section">
+      <div class="section-heading">
+        <p class="eyebrow">Good Job</p>
+        <h2>榮譽榜</h2>
+      </div>
+      <p class="section-intro">鼓勵孩子的努力與進步。</p>
+      <div class="honor-grid">
+        <div>閱讀小高手</div>
+        <div>整潔小天使</div>
+        <div>禮貌小達人</div>
+        <div>作業認真獎</div>
+        <div>熱心服務獎</div>
+      </div>
+    </section>
+
+    <section class="warm-reminder">
+      <div>
+        <p class="eyebrow">Reminder</p>
+        <h2>溫馨提醒</h2>
+        <p>每天帶齊學用品，記得喝水、早睡、吃早餐。讓我們一起陪伴一年六班的孩子快樂學習、健康成長！</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>一年六班班級網站</p>
+    <a href="#home">回到首頁</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
